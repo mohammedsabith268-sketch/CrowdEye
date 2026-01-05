@@ -92,7 +92,7 @@ CrowdGuard-AI/
 
 ### 🔧 Local Run (Full Features Recommended)
 ```bash
-git clone https://github.com/yourusername/CrowdGuard-AI.git
+git clone https://github.com/sriijk/CrowdGuard-AI.git
 cd CrowdGuard-AI
 pip install -r requirements.txt
 streamlit run streamlit_app.py
