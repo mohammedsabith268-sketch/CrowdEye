@@ -137,6 +137,9 @@ def process_video(cap):
     cap.release()
 
 # ------------------ MODES ------------------
+if "source_mode" not in st.session_state:
+    st.session_state.source_mode = None
+
 if st.session_state.source_mode is None:
     st.markdown("""
     This tool uses YOLOv8 for:
